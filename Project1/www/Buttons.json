@@ -1,0 +1,26 @@
+[
+  {
+    "id": "opt1",
+    "label": "Yes",
+    "x": 420,
+    "y": 520,
+    "w": 160,
+    "h": 48,
+    "bg": "#3a8",
+    "bgHover": "#4c9",
+    "fg": "#fff",
+    "action": "$gameParty.gainGold(100);"
+  },
+  {
+    "id": "opt2",
+    "label": "No",
+    "x": 600,
+    "y": 520,
+    "w": 160,
+    "h": 48,
+    "bg": "#a44",
+    "bgHover": "#c55",
+    "fg": "#fff",
+    "action": "$gameSwitches.setValue(1,false);"
+  }
+]
